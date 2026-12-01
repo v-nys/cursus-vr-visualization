@@ -13,12 +13,12 @@ Een voorraad zegt hoeveel items beschikbaar zijn. Een toestand zegt wat een onde
 
 | Toestand vóór de actie | Actie | Gevolg |
 | --- | --- | --- |
-| Leeg | Trigger | Klik; geen projectiel. |
-| Geladen | Trigger | Eén projectiel; toestand wordt huls. |
-| Huls | Trigger | Klik; geen projectiel. |
+| Leeg | Trigger | Geen verandering. |
+| Geladen | Trigger | Toestand wordt huls en de kamermesh wisselt. |
+| Huls | Trigger | Geen verandering. |
 | Willekeurig | Slede | Oude inhoud uitwerpen; één nieuwe patroon nemen als dat kan. |
 
-De magazijnteller daalt tijdens het laden van de kamer. Hij daalt niet nog eens tijdens afvuren. Neem je twee keer af voor hetzelfde projectiel, dan meng je twee verantwoordelijkheden.
+De magazijnteller daalt tijdens het laden van de kamer. Hij daalt niet nog eens tijdens afvuren. De kamer verandert bij de triggerdruk alleen haar eigen toestand.
 
 ```gdscript
 # De kamer vraagt een patroon; het magazijn bewaakt zijn eigen voorraad.

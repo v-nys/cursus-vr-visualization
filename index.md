@@ -25,7 +25,7 @@ De gameplayvoorbeelden staan waar relevant in GDScript en C#. De shadercode blij
 
 **Deze cursus is met generatieve AI opgesteld en uitgewerkt.** AI is gebruikt voor de tekststructuur, uitleg, codevoorbeelden, vertalingen tussen GDScript en C# en verduidelijkende diagrammen. De officiële Godot-documentatie, de documentatie van gebruikte uitbreidingen en de vermelde tutorialvideo's vormen de bronnen.
 
-AI-gegenereerde uitleg en code kunnen fouten, onvolledigheden of verkeerde aannames bevatten. Bronverwijzingen en documentatiecontroles zijn geen garantie dat een voorbeeld in elk project werkt. De codevoorbeelden zijn tijdens het schrijven niet in Godot gecompileerd of met een headset uitgevoerd. Gebruik ze daarom als leermateriaal en controleer het gedrag zelf in de genoemde versies.
+AI-gegenereerde uitleg en code kunnen fouten, onvolledigheden of verkeerde aannames bevatten. Bronverwijzingen en documentatiecontroles zijn geen garantie dat een voorbeeld in elk project werkt. De voorbeelden zijn niet met een headset uitgevoerd. Bij een hoofdstuk staat vermeld welke controles in Godot zijn uitgevoerd. Gebruik ze daarom als leermateriaal en controleer het gedrag zelf in de genoemde versies.
 
 De hoofdstukken en conceptpagina’s verwijzen naar de gebruikte bronnen. Niet elke video is integraal bekeken; de uitwerking steunt ook op hoofdstukbeschrijvingen en bijbehorende broncode.
 

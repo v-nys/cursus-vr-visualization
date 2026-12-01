@@ -62,6 +62,7 @@ def main():
                     'beweging/notities.md', 'beweging/notities.html',
                     'beweging/broncontrole.html',
                     'debugging/broncontrole.html', 'shaders/broncontrole.html',
+                    'objectmanipulatie/eigen-aantekeningen-video',
                     'objectmanipulatie/broncontrole.html', 'concepten/broncontrole.html'):
         if (root / private).exists():
             errors.append(f'Niet voor publicatie bedoeld bestand aanwezig: {private}')

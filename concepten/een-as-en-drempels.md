@@ -31,7 +31,7 @@ Alleen de zichtbare slede wordt op de begrensde positie getekend. De grijpbare h
 
 ## Een toestand is nog geen gebeurtenis
 
-`pull >= threshold` kan zestig physicsstappen na elkaar waar blijven. Als elke stap een patroon laadt, is één beweging plots zestig gebeurtenissen. Bewaar daarom of de drempel voor deze greep al is afgehandeld. In de les wordt die vlag bij loslaten hersteld.
+`pull >= threshold` kan zestig physicsstappen na elkaar waar blijven. Als elke stap een patroon laadt, is één beweging plots zestig gebeurtenissen. In de les geeft het script de hulpnode vrij zodra ze het eindpunt bereikt. Als de hand de greep mag behouden, kan je een vlag bijhouden en die bij het loslaten herstellen.
 
 Wil je opnieuw activeren zonder los te laten, gebruik dan twee drempels. Bijvoorbeeld: activeer boven 7,1 cm en maak pas opnieuw gereed onder 1 cm. Dat verschil heet **hysterese**. Het voorkomt dat kleine trackingvariaties rond één grens voortdurend activeren en resetten. Een tijdvertraging alleen lost dat ruimtelijke probleem niet op.
 

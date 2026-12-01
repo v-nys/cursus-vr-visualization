@@ -60,3 +60,5 @@ De volgende acht pagina's vullen de oorspronkelijke 25 bewegingsconcepten aan. Z
 | [Eén as, begrenzing en drempels](een-as-en-drempels.md) | Hoe je beweging begrenst en één gebeurtenis per bediening maakt. |
 | [Instanties en levensduur](instanties-en-levensduur.md) | Waar een projectiel hoort en wanneer het weer verdwijnt. |
 | [Animatiegebeurtenissen en spelgedrag](animatiegebeurtenissen.md) | Hoe presentatie en speltoestand op één moment samenwerken. |
+
+In deel 4 komen deze begrippen samen. [SlideOrigin en de meetruimte](../objectmanipulatie/cursus.md#de-slede-met-de-vrije-hand-bedienen) past lokale transforms toe. [Vrijgeven en terugzetten](../objectmanipulatie/cursus.md#meten-vrijgeven-en-terugzetten) toont de volgorde van de signalen. [Kamermeshes en de losse huls](../objectmanipulatie/cursus.md#de-kamer-tonen-en-de-oude-inhoud-uitwerpen) combineert de kamertoestand met de levensduur van een instantie.
